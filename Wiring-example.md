@@ -1,0 +1,1 @@
+![Wiring sample](https://github.com/Kolkir/orange-pi/blob/master/misc/wiring-ex.jpg)
