@@ -1,0 +1,1 @@
+I've successfully used convertor based on CP2102 chip. Don't forget to switch Rx, Tx signals on board and to converter.
