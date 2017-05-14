@@ -1,0 +1,1 @@
+![Pinout scheme](https://github.com/Kolkir/orange-pi/blob/master/misc/Orange-Pi-Zero-Pinout.jpg)
