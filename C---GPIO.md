@@ -1,1 +1,0 @@
-[C/C++ GPIO library](https://github.com/xpertsavenue/WiringOP-Zero)
