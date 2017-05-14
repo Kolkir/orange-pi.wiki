@@ -12,5 +12,6 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 
 External sources:
 
+* [Beginners guide](http://lucsmall.com/2017/01/19/beginners-guide-to-the-orange-pi-zero)
 * [Xunlong Orange-Pi Zero page](http://www.linux-sunxi.org/Xunlong_Orange_Pi_Zero) 
 
