@@ -7,6 +7,7 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 * [Pinout scheme](https://github.com/Kolkir/orange-pi/wiki/Pinout)
 * [Power supply from expansion port](https://github.com/Kolkir/orange-pi/wiki/GPIO-Power)
 * [Wiring example](https://github.com/Kolkir/orange-pi/wiki/Wiring-example)
+* [USB to UART](https://github.com/Kolkir/orange-pi/wiki/USB-to-UART)
 
 
 External sources:
