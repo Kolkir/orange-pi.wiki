@@ -4,6 +4,8 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 * [How add Power button](https://github.com/Kolkir/orange-pi/wiki/Power-button)
 * [GPIO from Python](https://github.com/Kolkir/orange-pi/wiki/Python-GPIO)
 * [GPIO from C/C++](https://github.com/Kolkir/orange-pi/wiki/Cpp--GPIO)
+* [Pinout scheme](https://github.com/Kolkir/orange-pi/wiki/Pinout)
+* [Power supply from expansion port](https://github.com/Kolkir/orange-pi/wiki/GPIO-Power)
 
 
 External sources:
