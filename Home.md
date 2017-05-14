@@ -2,4 +2,6 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 
 * [How to configure GPIO on boot](https://github.com/Kolkir/orange-pi/wiki/GPIO-boot-confguration)
 * [How add Power button](https://github.com/Kolkir/orange-pi/wiki/Power-button)
+* [GPIO from Python](https://github.com/Kolkir/orange-pi/wiki/Pyhton-GPIO)
+
 
