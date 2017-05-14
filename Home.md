@@ -6,3 +6,7 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 * [GPIO from C/C++](https://github.com/Kolkir/orange-pi/wiki/Cpp--GPIO)
 
 
+External sources:
+
+* [Xunlong Orange-Pi Zero page](http://www.linux-sunxi.org/Xunlong_Orange_Pi_Zero) 
+
