@@ -1,0 +1,3 @@
+Orange-Pi Zero can be powered via one of the Expansion Port (25 pins header) pin headers (using 5V/GND pins). It can solve [problems](http://linux-sunxi.org/Xunlong_Orange_Pi_Zero#Powering_the_board) when using the Expansion board to connect more USB devices when you want to power the board through the Micro USB connector Voltage drops affecting stability are likely to happen. 
+
+Also it will free yours OTG port which can be used for serial communications, see this [link](https://oshlab.com/enable-g_serial-usb-otg-console-orange-pi-armbian) for details.
