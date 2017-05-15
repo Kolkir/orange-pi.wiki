@@ -9,6 +9,7 @@ I assume that Orange-Pi Zero and [Armbian](https://www.armbian.com/) is used.
 * [Power supply from expansion port](https://github.com/Kolkir/orange-pi/wiki/GPIO-Power)
 * [Wiring example](https://github.com/Kolkir/orange-pi/wiki/Wiring-example)
 * [USB to UART](https://github.com/Kolkir/orange-pi/wiki/USB-to-UART)
+* [Serial console with OTG](https://github.com/Kolkir/orange-pi/wiki/OTG-serial-console)
 
 
 External sources:
